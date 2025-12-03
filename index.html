@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            text-align:center;
+        }
+        .lightbox{background-color: rgba(0,0,0,0.8);
+            position: absolute;
+            top:0;
+            bottom:0;
+            left:0;
+            width: 100%;
+            height:100%;
+            opacity:0;
+            pointer-events:none;
+            transition: opacity 1s;
+
+        }
+        .lightbox:target{
+            opacity:1;
+            pointer-events: auto;
+        }
+        .close{
+            position: absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+        }
+        a.img{height:40vh;
+             width:20vw;
+             transition :transform 0.2s;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>light box animation</title>
+</head>
+<body>
+    <a href ="#img1"><img src="images.png" alt ="insta"> </a>
+    <a href ="#img2"><img src="images.png" alt ="insta"> </a>
+    <a href ="#img3"><img src="images.png" alt ="insta"> </a>
+
+    <div class = "lightbox" id ="img1">    
+    <img src="images.png" alt ="insta">
+    <a href ="#" class="close"></a>
+    </div>
+    <div class ="lightbox" id ="img2">
+        <img src="images.png" alt ="insta">
+        <a href ="#" class="close"></a></div>
+    <div class ="lightbox" id ="img3">
+        <a href ="#" class="close"></a>
+    <img src="images.png" alt ="insta"> 
+    </div>
+</body>
+</html>
